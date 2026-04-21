@@ -1,0 +1,63 @@
+{
+  "theme_overrides": {
+    "One Dark": {
+      "editor.background": "#14161b",
+      "editor.foreground": "#e0e2ea",
+      "editor.active_line.background": "#2c2e33",
+      "editor.line_number": "#4f5258",
+      "editor.active_line_number": "#9b9ea4",
+      "search.match_background": "#6b5300",
+      "syntax": {
+        "comment": {
+          "color": "#9b9ea4"
+        },
+        "string": {
+          "color": "#b3f6c0"
+        },
+        "variable": {
+          "color": "#e0e2ea"
+        },
+        "variable.special": {
+          "color": "#e0e2ea"
+        },
+        "property": {
+          "color": "#e0e2ea"
+        },
+        "property.json_key": {
+          "color": "#e0e2ea"
+        },
+        "function": {
+          "color": "#8cf8f7"
+        },
+        "keyword": {
+          "color": "#e0e2ea",
+          "font_weight": 700
+        },
+        "operator": {
+          "color": "#e0e2ea"
+        },
+        "type": {
+          "color": "#e0e2ea"
+        },
+        "constant": {
+          "color": "#e0e2ea"
+        },
+        "number": {
+          "color": "#e0e2ea"
+        },
+        "boolean": {
+          "color": "#e0e2ea"
+        },
+        "punctuation": {
+          "color": "#e0e2ea"
+        },
+        "punctuation.special": {
+          "color": "#a6dbff"
+        },
+        "embedded": {
+          "color": "#a6dbff"
+        }
+      }
+    }
+  }
+}
